@@ -45,7 +45,7 @@
             label1.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.Location = new Point(47, 38);
             label1.Name = "label1";
-            label1.Size = new Size(370, 20);
+            label1.Size = new Size(402, 20);
             label1.TabIndex = 0;
             label1.Text = "Enter State Tax Rates as a decimal (e.g., 0.08875 for 8.875%)";
             // 
@@ -54,7 +54,7 @@
             label2.AutoSize = true;
             label2.Location = new Point(47, 94);
             label2.Name = "label2";
-            label2.Size = new Size(106, 15);
+            label2.Size = new Size(103, 15);
             label2.TabIndex = 1;
             label2.Text = "New York Tax Rate";
             // 
@@ -63,7 +63,7 @@
             label3.AutoSize = true;
             label3.Location = new Point(47, 148);
             label3.Name = "label3";
-            label3.Size = new Size(114, 15);
+            label3.Size = new Size(111, 15);
             label3.TabIndex = 2;
             label3.Text = "New Jersey Tax Rate";
             // 
@@ -72,7 +72,7 @@
             label4.AutoSize = true;
             label4.Location = new Point(47, 206);
             label4.Name = "label4";
-            label4.Size = new Size(121, 15);
+            label4.Size = new Size(118, 15);
             label4.TabIndex = 3;
             label4.Text = "Connecticut Tax Rate";
             // 
@@ -113,12 +113,13 @@
             btnReturn.TabIndex = 8;
             btnReturn.Text = "&Return";
             btnReturn.UseVisualStyleBackColor = true;
+            btnReturn.Click += btnReturn_Click;
             // 
             // Form2
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(498, 420);
+            ClientSize = new Size(477, 345);
             Controls.Add(btnReturn);
             Controls.Add(txtConnecticutRate);
             Controls.Add(txtNewJerseyRate);
@@ -130,6 +131,7 @@
             Controls.Add(label1);
             Name = "Form2";
             Text = "State Tax Rate Settings";
+            Shown += Form2_Shown;
             ResumeLayout(false);
             PerformLayout();
         }
